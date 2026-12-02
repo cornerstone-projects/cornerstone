@@ -61,6 +61,11 @@
                       value="Please use Collections.emptyList()/emptyMap()/emptySet() for creating empty lists/maps/sets."/>
             <property name="ignoreComments" value="true"/>
         </module>
+        <module name="com.puppycrawl.tools.checkstyle.checks.regexp.RegexpSinglelineJavaCheck">
+            <property name="maximum" value="0"/>
+            <property name="format" value="(\[\] \w+ =) new \w+(\&amp;lt.+\&amp;gt)?\[\]" />
+            <property name="message" value="Please initialize array with values without the new keyword, for example: replace 'new int[] {1}' with '{1}'." />
+        </module>
     </module>
     <module name="RegexpMultiline">
         <property name="fileExtensions" value="java"/>

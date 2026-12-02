@@ -26,9 +26,9 @@ class WindowIteratorIntegrationTests extends DataJpaTestBase {
 
 	private static final int pageSize = 10;
 
-	private static final String[][] sortKeys = new String[][] { null, { "id" }, { "seqNo" }, { "seqNo", "id" } };
+	private static final String[][] sortKeys = { null, { "id" }, { "seqNo" }, { "seqNo", "id" } };
 
-	private static final Integer[] totals = new Integer[] { 0, 5, 10, 15, 20, 25 };
+	private static final Integer[] totals = { 0, 5, 10, 15, 20, 25 };
 
 	@Autowired
 	TestEntityRepository repository;
